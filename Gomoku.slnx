@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Gomoku.Controller/Gomoku.Controller.csproj" />
+  <Project Path="Gomoku.Model/Gomoku.Model.csproj" />
+  <Project Path="Gomoku.Tests/Gomoku.Tests.csproj" Id="5819b0c7-83f9-499f-9969-ba47270f23c4" />
+  <Project Path="Gomoku.View/Gomoku.View.csproj" />
+</Solution>
